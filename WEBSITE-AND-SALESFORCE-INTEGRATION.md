@@ -72,7 +72,7 @@ These are planned additions, not completed features.
 
 The GitHub Pages address planned for the draft is:
 
-https://kabelogopane.github.io/Mfanageza-Trading-and-Projects/
+https://gavaoriginatordigitaltech.github.io/Mfanageza-Trading-and-Projects/
 
 The preferred custom domain to check is **mfanageza.co.za**. It is not confirmed as registered or connected. The company should own the domain registration account. After registration, the DNS records and GitHub Pages custom-domain settings must be configured and tested before the custom address is advertised.
 

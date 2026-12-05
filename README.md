@@ -7,11 +7,11 @@ The website is designed to help people understand the company, learn about its m
 
 ## View the website
 
-Planned website address:
+Published website address:
 
-https://kabelogopane.github.io/Mfanageza-Trading-and-Projects/
+https://gavaoriginatordigitaltech.github.io/Mfanageza-Trading-and-Projects/
 
-The website address will work once publishing has been enabled and the latest version has finished going live.
+The website is published through GitHub Pages. Check the live address after any future deployment.
 
 ## What is included
 
